@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Khan ❤️ My Love</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background: radial-gradient(circle at top, #fff0f3, #ffb3c6);
+            color: #5a1a2f;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 70px 20px 40px;
+        }
+
+        header h1 {
+            font-size: 52px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 22px;
+            font-style: italic;
+        }
+
+        .love-card {
+            background: rgba(255, 255, 255, 0.85);
+            margin: 30px auto;
+            padding: 40px;
+            max-width: 780px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .love-card h2 {
+            font-size: 32px;
+            margin-bottom: 18px;
+            color: #7a1f3d;
+        }
+
+        .love-card p {
+            font-size: 19px;
+            line-height: 1.9;
+        }
+
+        .highlight {
+            color: #c9184a;
+            font-weight: bold;
+        }
+
+        .promise {
+            font-size: 20px;
+            margin: 14px 0;
+        }
+
+        footer {
+            padding: 35px 20px 50px;
+            font-size: 20px;
+        }
+
+        .heart {
+            color: #c9184a;
+            font-size: 30px;
+        }
+
+        /* Floating hearts */
+        .floating-heart {
+            position: fixed;
+            bottom: -40px;
+            font-size: 26px;
+            animation: floatUp 7s linear infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes floatUp {
+            from {
+                transform: translateY(0);
+                opacity: 0.7;
+            }
+            to {
+                transform: translateY(-120vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Husband, Khan ❤️</h1>
+        <p>The love Allah chose for my heart</p>
+    </header>
+
+    <div class="love-card">
+        <h2>To My Khan</h2>
+        <p>
+            Khan,  
+            from the moment you became part of my life, everything felt calmer,
+            warmer, and more meaningful. You are not just my husband —
+            you are my safe place, my peace, and my strongest dua.
+            <br><br>
+            In a world full of noise, your presence feels like home.
+        </p>
+    </div>
+
+    <div class="love-card">
+        <h2>Why I Love You</h2>
+        <p class="promise">🤍 I love the way you care without saying much</p>
+        <p class="promise">🤍 I love how your presence makes me feel protected</p>
+        <p class="promise">🤍 I love your patience, your strength, your heart</p>
+        <p class="promise">🤍 I love the way you love me</p>
+    </div>
+
+    <div class="love-card">
+        <h2>My Promise to You</h2>
+        <p>
+            I promise to stand beside you in ease and in difficulty.
+            I promise to choose you, even on hard days.
+            I promise to make dua for you in silence
+            and to love you loudly with my actions.
+            <br><br>
+            <span class="highlight">You are my forever, Khan.</span>
+        </p>
+    </div>
+
+    <div class="love-card">
+        <h2>Forever Us</h2>
+        <p>
+            If I had a thousand lifetimes,
+            I would still choose you in every single one.
+            <br><br>
+            My husband, my love, my home —
+            <span class="highlight">I love you endlessly.</span>
+        </p>
+    </div>
+
+    <footer>
+        Made only for you, Khan <span class="heart">♥</span><br>
+        Yours — today, tomorrow, and always
+    </footer>
+
+    <!-- Floating hearts -->
+    <script>
+        setInterval(() => {
+            const heart = document.createElement("div");
+            heart.className = "floating-heart";
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 7000);
+        }, 600);
+    </script>
+
+</body>
+</html>
